@@ -1,0 +1,3 @@
+Hausman test for Fixed Effects vs Random Effects
+------------------------------------------------
+Chi2(Prob > Chi2 = 

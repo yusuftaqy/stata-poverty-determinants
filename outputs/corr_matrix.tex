@@ -1,0 +1,19 @@
+\begin{table}[htbp]\centering
+\def\sym#1{\ifmmode^{#1}\else\(^{#1}\)\fi}
+\caption{Correlation Matrix}
+\begin{tabular}{l*{6}{c}}
+\hline\hline
+                    &\multicolumn{6}{c}{(1)}                                                                                                            \\
+                    &\multicolumn{6}{c}{}                                                                                                               \\
+                    &poverty\_rate         &school\_years         &unemployment\_rate         &  gdp\_growth         &industry\_share         &   gdi\_index         \\
+\hline
+poverty\_rate        &           1         &                     &                     &                     &                     &                     \\
+school\_years        &      -0.547\sym{***}&           1         &                     &                     &                     &                     \\
+unemployment\_rate   &      -0.232\sym{***}&       0.462\sym{***}&           1         &                     &                     &                     \\
+gdp\_growth          &      0.0857\sym{***}&     -0.0539\sym{***}&     -0.0374\sym{*}  &           1         &                     &                     \\
+industry\_share      &      -0.173\sym{***}&       0.281\sym{***}&       0.207\sym{***}&      0.0484\sym{***}&           1         &                     \\
+gdi\_index           &      -0.440\sym{***}&       0.530\sym{***}&       0.151\sym{***}&     -0.0541\sym{***}&      0.0817\sym{***}&           1         \\
+\hline\hline
+\multicolumn{7}{l}{\footnotesize \sym{*} \(p<0.05\), \sym{**} \(p<0.01\), \sym{***} \(p<0.001\)}\\
+\end{tabular}
+\end{table}
